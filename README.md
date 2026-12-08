@@ -8,6 +8,14 @@ Based on [Adjoint Thinking](https://www.amazon.com/dp/B0H3DWP3SP), this source-a
 
 The environment is designed to help you use AI without letting unchecked machine output carry your name.
 
+## Official Adjoint Thinking references
+
+- [Official methodology website](https://adjointthinking.com/)
+- [Framework definition](https://adjointthinking.com/adjoint-thinking-ai/)
+- [Book by Khalid Saqr](https://adjointthinking.com/book/)
+- [Practical instruments](https://adjointthinking.com/resources/): [Verification Receipt](https://adjointthinking.com/ai-output-verification-checklist/), [Reasoning Ledger](https://adjointthinking.com/check-ai-reasoning-ledger/) and [Living Dossier](https://adjointthinking.com/ai-research-provenance-living-dossier/).
+- [Author's publication record](https://khalid-saqr.github.io/works/adjoint-thinking/)
+
 ## What this is not
 
 This is not software. It is not a plugin, extension, SaaS product, API wrapper, legal tool, medical tool, financial tool, engineering certification tool, or security system.
