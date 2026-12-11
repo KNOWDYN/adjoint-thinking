@@ -10,6 +10,8 @@ The environment is designed to help you use AI without letting unchecked machine
 
 ## Official Adjoint Thinking references
 
+The [Adjoint Thinking Studio](https://adjointthinking.com/studio/) is the official interactive companion. Explore its [intellectual instruments](https://adjointthinking.com/studio/instruments/), [personalised AI environment builder](https://adjointthinking.com/studio/environment/), and [experiments in thinking](https://adjointthinking.com/case-library/#experiments). The Studio uses selected adaptations of this source-available pack; the book and publisher's licence retain their respective intellectual property boundaries.
+
 - [Official methodology website](https://adjointthinking.com/)
 - [Framework definition](https://adjointthinking.com/adjoint-thinking-ai/)
 - [Book by Khalid Saqr](https://adjointthinking.com/book/)
